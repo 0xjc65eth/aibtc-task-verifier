@@ -1,0 +1,10 @@
+{
+  "repo_path": "reject-fixture",
+  "required_files": ["README.md", "LICENSE", "tool.py"],
+  "allowed_licenses": ["MIT"],
+  "readme_terms": ["Usage"],
+  "command": ["python3", "tool.py"],
+  "expected_json": {
+    "ok": true
+  }
+}

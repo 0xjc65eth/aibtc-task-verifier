@@ -1,0 +1,13 @@
+{
+  "repo_path": "../../aibtc-sybil-scorer",
+  "required_files": ["README.md", "LICENSE", "sybil_scorer.py"],
+  "allowed_licenses": ["MIT", "Apache", "BSD"],
+  "readme_terms": ["Usage", "Signals", "Scoring"],
+  "command": ["python3", "sybil_scorer.py", "SPFBZ0GG3BC6C6BAEPV4NB03G3R5KJB3CWNXB8Q2", "--pretty"],
+  "timeout_seconds": 20,
+  "expected_json": {
+    "reports.0.address": "SPFBZ0GG3BC6C6BAEPV4NB03G3R5KJB3CWNXB8Q2",
+    "reports.0.score": "*",
+    "reports.0.top_signals": "*"
+  }
+}

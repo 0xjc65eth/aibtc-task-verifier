@@ -1,0 +1,13 @@
+{
+  "repo_path": "..",
+  "required_files": ["README.md", "LICENSE", "verifier.py"],
+  "allowed_licenses": ["MIT"],
+  "readme_terms": ["Evidence", "deterministic"],
+  "command": ["python3", "verifier.py", "samples/accept-minimal-cli.json"],
+  "timeout_seconds": 20,
+  "expected_json": {
+    "verdict": "ACCEPT",
+    "checks": "*",
+    "cost.network_calls": 0
+  }
+}

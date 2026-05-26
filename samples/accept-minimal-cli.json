@@ -1,0 +1,14 @@
+{
+  "repo_path": "..",
+  "required_files": ["README.md", "LICENSE", "verifier.py"],
+  "allowed_licenses": ["MIT", "Apache", "BSD"],
+  "readme_terms": ["Run", "Trust Model", "Cost"],
+  "command": ["python3", "verifier.py", "samples/reject-missing-license.json"],
+  "expected_exit_codes": [2],
+  "timeout_seconds": 20,
+  "expected_json": {
+    "verdict": "REJECT",
+    "checks": "*",
+    "cost.sats_estimate": 0
+  }
+}
